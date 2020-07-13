@@ -3,6 +3,7 @@ import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/model/Product.dart';
 import 'package:smooth_app/cards/product_cards/smooth_product_card_template.dart';
+import 'package:smooth_app/pages/product_page.dart';
 import 'package:smooth_app/views//smooth_product_sneak_peek_view.dart';
 import 'package:smooth_ui_library/page_routes/smooth_sneak_peek_route.dart';
 import 'package:smooth_ui_library/widgets/smooth_product_image.dart';
@@ -19,7 +20,11 @@ class SmoothProductCardFound extends SmoothProductCardTemplate {
   Widget build(BuildContext context) {
     return GestureDetector(
       onTap: () {
-        _openSneakPeek(context);
+        //_openSneakPeek(context);
+        Navigator.push<dynamic>(
+          context,
+          MaterialPageRoute<dynamic>(builder: (BuildContext context) => ProductPage(product: product,)),
+        );
       },
       child: Hero(
         tag: heroTag,
