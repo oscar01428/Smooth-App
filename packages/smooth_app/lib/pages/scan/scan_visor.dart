@@ -1,23 +1,34 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
+import 'package:smooth_app/pages/scan/scan_flash_toggle.dart';
 
 class ScannerVisorWidget extends StatelessWidget {
   const ScannerVisorWidget({Key? key}) : super(key: key);
 
   @override
   Widget build(BuildContext context) {
-    return SizedBox.fromSize(
-      size: getSize(context),
-      child: CustomPaint(
-        painter: ScanVisorPainter(),
-        child: Center(
-          child: SvgPicture.asset(
-            'assets/icons/visor_icon.svg',
-            width: 35.0,
-            height: 32.0,
+    return Stack(
+      children: <Widget>[
+        SizedBox.fromSize(
+          size: getSize(context),
+          child: CustomPaint(
+            painter: ScanVisorPainter(),
+            child: Center(
+              child: SvgPicture.asset(
+                'assets/icons/visor_icon.svg',
+                width: 35.0,
+                height: 32.0,
+              ),
+            ),
           ),
         ),
-      ),
+        Positioned.directional(
+          textDirection: Directionality.of(context),
+          end: 0.0,
+          bottom: 0.0,
+          child: const ScannerFlashToggleWidget(),
+        )
+      ],
     );
   }
 
