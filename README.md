@@ -65,7 +65,7 @@
 
 ## Current Release
 
-- https://github.com/openfoodfacts/smooth-app/releases
+- https://github.com/oscar01428/Smooth-App/release
 - Latest commit deployed to Apple App Store: Released on November 14th, 2025 as Version 4.22.0
 - Latest commit deployed to Google Play Store: November 13th, 2025 as Version 4.22.0
 - Latest commit deployed to F-Droid: November 15th, 2025 as Version 4.22.3
@@ -139,9 +139,6 @@ these commands:
     - `flutter pub cache clean` or manually delete the
     - `C:\Users\~\AppData\Local\Pub\Cache`  file.
       Then redo the above procedure to run the app.
-
-- [Contributing Guidelines](https://github.com/openfoodfacts/smooth-app/blob/develop/CONTRIBUTING.md)
-
 <br>
 
 <details><summary><h3>Thanks</h3></summary>
@@ -150,8 +147,3 @@ In addition to the core role of the community, we also had the support from seve
 </details>
 <br>
 
-## Contributors
-
-<a href="https://github.com/openfoodfacts/smooth-app/graphs/contributors">
-  <img alt="List of contributors to this repository" src="https://contrib.rocks/image?repo=openfoodfacts/smooth-app" />
-</a>
